@@ -1,0 +1,8 @@
+# Decisor Binario — Canales Aditivos
+# Probado con Python 3.12, NumPy 2.5, SciPy 1.18, Matplotlib 3.11 (NumPy >= 2.0 exige Python >= 3.9)
+# pip install -r requirements.txt
+
+PyQt5>=5.15.0      # solo para la GUI (main.py); no hace falta para generar_figuras.py
+matplotlib>=3.5.0
+numpy>=2.0         # los tests usan np.trapezoid (NumPy >= 2.0)
+scipy>=1.10        # betaincinv (IC exactos), erf/erfc y pruebas de validación independiente
